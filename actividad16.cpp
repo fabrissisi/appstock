@@ -316,6 +316,11 @@ void ingresarDatosPaquete(int codigo, datosEnvio matriz[][3], sucursal sucursale
 	mostrarSucursal(sucursales[codigo-1]);
 }
 
+void saludo () {
+	cout << "Bienvenido al sistema de cotizacion de envios." << endl;
+	cout << "-----------------------------------------------" << endl;
+}
+
 int main() {
 	sucursal sucursales[10];
 	sucursal sucursalIn;
