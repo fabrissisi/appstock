@@ -321,6 +321,11 @@ void saludo () {
 	cout << "-----------------------------------------------" << endl;
 }
 
+void despedida () {
+	cout << "Gracias por utilizar el sistema de cotizacion de envios." << endl;
+	cout << "-----------------------------------------------" << endl;
+}
+
 int main() {
 	sucursal sucursales[10];
 	sucursal sucursalIn;
